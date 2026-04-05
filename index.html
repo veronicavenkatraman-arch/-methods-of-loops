@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>LOOPS IN JAVASCRIPT</h2>
+        <p>Favourite Colours : </p><br>
+        <p id="demo"></p>
+        <script>
+            var colours = ["Purple", "Pink", "Sky Blue", "Green", "Orange", "Red"];
+            var text = "";
+            var i;
+            for (i = 0; i < colours.length; i++) {
+                text += colours[i] + "<br>" ;
+            }
+            document.getElementById("demo").innerHTML = text;
+        </script>
+    </body>
+</html>
